@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>RUDRA MEDIA — Post Production • Music Label • Video Production</title>
+  <meta name="description" content="RUDRA MEDIA is a full‑service post‑production studio, music label, and video production company founded by Rahul Singh Rathod." />
+  <meta name="theme-color" content="#0f172a" />
+  <style>
+    :root{
+      --bg:#0b1020;          /* deep slate */
+      --text:#e6e9f2;        /* soft white */
+      --muted:#9aa3b2;       /* muted gray */
+      --brand:#6ee7b7;       /* mint */
+      --brand-2:#60a5fa;     /* sky */
+      --card:#121a33;        /* card surface */
+      --stroke:#223058;      /* outlines */
+      --accent:#f59e0b;      /* amber */
+      --danger:#ef4444;      /* red */
+      --shadow:0 10px 30px rgba(0,0,0,.35);
+    }
+
+    /* Reset & base */
+    *,*::before,*::after{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0; font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, "Helvetica Neue", Arial, "Apple Color Emoji", "Segoe UI Emoji";
+      background: radial-gradient(1200px 600px at 10% -10%, #111938 0%, transparent 60%),
+                  radial-gradient(900px 500px at 110% 0%, #0e1633 0%, transparent 55%),
+                  var(--bg);
+      color:var(--text);
+      line-height:1.6;
+    }
+    a{color:inherit;text-decoration:none}
+    img{max-width:100%;display:block}
+
+    /* Layout */
+    .container{width:min(1100px, 92vw); margin-inline:auto}
+    .grid{display:grid; gap:24px}
+    .section{padding:80px 0}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,.02), rgba(255,255,255,.00)); border:1px solid var(--stroke); border-radius:18px; box-shadow:var(--shadow);}
+
+    /* Top nav */
+    header{position:sticky; top:0; z-index:50; backdrop-filter:saturate(160%) blur(8px); background:linear-gradient(180deg, rgba(11,16,32,.85), rgba(11,16,32,.55)); border-bottom:1px solid rgba(255,255,255,0.06)}
+    .navbar{display:flex; align-items:center; justify-content:space-between; padding:14px 0}
+    .brand{display:flex; gap:12px; align-items:center}
+    .logo{
+      width:38px; height:38px; border-radius:10px; display:grid; place-items:center; font-weight:800; letter-spacing:.5px;
+      background:conic-gradient(from 210deg, var(--brand), var(--brand-2)); color:#0a1022; box-shadow:0 6px 18px rgba(96,165,250,.35)
+    }
+    nav a{padding:10px 12px; border-radius:10px; color:var(--muted)}
+    nav a:hover{background:rgba(255,255,255,.06); color:var(--text)}
+
+    /* Hero */
+    .hero{display:grid; gap:28px; padding:92px 0 40px; align-items:center}
+    .hero h1{font-size:clamp(32px, 4.6vw, 56px); line-height:1.05; margin:0}
+    .hero p{font-size:clamp(16px, 2.2vw, 19px); color:var(--muted); margin:4px 0 0}
+    .badges{display:flex; gap:10px; flex-wrap:wrap; margin-top:14px}
+    .badge{padding:6px 10px; border-radius:999px; border:1px solid var(--stroke); color:var(--muted); font-size:13px; background:rgba(255,255,255,.03)}
+    .cta{display:flex; gap:12px; align-items:center; margin-top:22px}
+    .btn{padding:12px 16px; border-radius:12px; border:1px solid var(--stroke); font-weight:600; letter-spacing:.2px; display:inline-flex; align-items:center; gap:10px}
+    .btn.primary{background:linear-gradient(180deg, #1b264a, #142040); border-color:#223058}
+    .btn:hover{transform:translateY(-1px)}
+
+    /* Section titles */
+    .eyebrow{font-size:12px; letter-spacing:.18em; text-transform:uppercase; color:var(--brand); font-weight:700}
+    h2{font-size:clamp(24px, 3vw, 36px); margin:8px 0 16px}
+    .lead{color:var(--muted)}
+
+    /* About */
+    .about{grid-template-columns: 1.2fr .8fr}
+    .about .card{padding:28px}
+
+    /* Services */
+    .services{grid-template-columns: repeat(12, 1fr)}
+    .service{grid-column: span 4; padding:24px}
+    .service h3{margin:0 0 8px; font-size:20px}
+    .service p{margin:0; color:var(--muted)}
+    .service .icon{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:rgba(255,255,255,.06); border:1px solid var(--stroke); margin-bottom:12px}
+
+    /* Showcase */
+    .showcase{grid-template-columns:1fr 1fr}
+    .video{aspect-ratio:16/9; width:100%; border-radius:16px; overflow:hidden; border:1px solid var(--stroke)}
+
+    /* Founder */
+    .founder{grid-template-columns:.9fr 1.1fr}
+    .avatar{width:120px;height:120px;border-radius:18px; background:linear-gradient(135deg, var(--brand), var(--brand-2)); display:grid; place-items:center; color:#0a1022; font-weight:800; font-size:42px; box-shadow:var(--shadow); border:1px solid var(--stroke)}
+    .founder .card{padding:26px}
+
+    /* Contact */
+    form{display:grid; gap:12px}
+    input, textarea{
+      background:rgba(255,255,255,.03); border:1px solid var(--stroke); padding:12px 14px; border-radius:12px; color:var(--text); outline:none
+    }
+    input:focus, textarea:focus{border-color:var(--brand)}
+
+    /* Footer */
+    footer{padding:26px 0; color:var(--muted); border-top:1px solid rgba(255,255,255,.06)}
+
+    /* Responsive */
+    @media (max-width: 900px){
+      .about, .showcase, .founder{grid-template-columns:1fr}
+      .service{grid-column: span 6}
+    }
+    @media (max-width: 640px){
+      nav{display:none}
+      .service{grid-column: span 12}
+    }
+  </style>
+  <script>
+    // Smooth in-page scroll
+    document.addEventListener('DOMContentLoaded', () => {
+      document.querySelectorAll('a[href^="#"]').forEach(a => {
+        a.addEventListener('click', e => {
+          const id = a.getAttribute('href').slice(1);
+          const el = document.getElementById(id);
+          if(el){ e.preventDefault(); el.scrollIntoView({behavior:'smooth', block:'start'}); }
+        });
+      });
+    });
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "RUDRA MEDIA",
+    "url": "https://example.com",
+    "logo": "https://example.com/logo.png",
+    "description": "Full-service post production studio, music label, and video production company.",
+    "founder": {
+      "@type": "Person",
+      "name": "Rahul Singh Rathod",
+      "jobTitle": "Founder & Owner"
+    },
+    "sameAs": [
+      "https://www.youtube.com/@RUDRAMEDIA"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="container navbar">
+      <div class="brand">
+        <div class="logo">RM</div>
+        <div>
+          <strong style="letter-spacing:.4px">RUDRA MEDIA</strong><br>
+          <span style="color:var(--muted); font-size:12px">Post • Music • Video</span>
+        </div>
+      </div>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#work">Work</a>
+        <a href="#founder">Founder</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="container hero">
+    <div>
+      <div class="badges">
+        <span class="badge">Post Production</span>
+        <span class="badge">Music Label</span>
+        <span class="badge">Video Production</span>
+      </div>
+      <h1>Stories finished to perfection — sound, picture, and performance.</h1>
+      <p>RUDRA MEDIA is a creative powerhouse delivering cinematic edit, color, VFX, sound design, music publishing, and full‑stack video production for artists and brands.</p>
+      <div class="cta">
+        <a class="btn primary" href="#contact" aria-label="Start a project">
+          <!-- play icon -->
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M8 5v14l11-7L8 5z" stroke="currentColor" stroke-width="1.5" fill="currentColor"/></svg>
+          Start a project
+        </a>
+        <a class="btn" href="#work" aria-label="Watch our work">
+          <!-- sparkle icon -->
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 2l1.6 4.4L18 8l-4.4 1.6L12 14l-1.6-4.4L6 8l4.4-1.6L12 2zM20 14l.9 2.5L23 17l-2.1.5L20 20l-.9-2.5L17 17l2.1-.5L20 14z" stroke="currentColor" stroke-width="1.2"/></svg>
+          Watch our work
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="section">
+    <div class="container grid about">
+      <div class="card">
+        <div class="eyebrow">About</div>
+        <h2>About RUDRA MEDIA</h2>
+        <p class="lead">Founded with an artist‑first philosophy, RUDRA MEDIA blends meticulous post workflows with original music and efficient production to deliver release‑ready content.</p>
+        <ul style="margin:14px 0 0; padding-left:18px; color:var(--muted)">
+          <li>End‑to‑end finishing: offline/online edit, color grading, VFX & motion.</li>
+          <li>Audio excellence: sound design, ADR, Foley, stereo/5.1 mix & master.</li>
+          <li>Music label services: A&R, distribution, rights management & promotions.</li>
+          <li>On‑set to final delivery: scripting, directing, shoots, and post supervision.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="eyebrow">Channel</div>
+        <h2>YouTube • RUDRA MEDIA</h2>
+        <p class="lead">Explore music videos, behind‑the‑scenes, and client work on our official channel.</p>
+        <a class="btn" href="https://www.youtube.com/@RUDRAMEDIA" target="_blank" rel="noopener">Visit Channel</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="section">
+    <div class="container">
+      <div class="eyebrow">Services</div>
+      <h2>What we do</h2>
+      <p class="lead">From set to screen: production, post, and label under one roof.</p>
+      <div class="grid services" style="margin-top:18px">
+        <!-- Post Production -->
+        <div class="card service">
+          <div class="icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M3 9h18" stroke="currentColor" stroke-width="1.5"/><rect x="7" y="13" width="4" height="3" rx="1" fill="currentColor"/></svg>
+          </div>
+          <h3>Post Production</h3>
+          <p>Picture edit, conform, grade, motion graphics, VFX, online, and delivery (ProRes, DCP, IMF, OTT specs).</p>
+        </div>
+        <!-- Music Label -->
+        <div class="card service">
+          <div class="icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M9 18a3 3 0 100-6 3 3 0 000 6zM17 6v9a3 3 0 11-2-2.83V6h2z" stroke="currentColor" stroke-width="1.5"/></svg>
+          </div>
+          <h3>Music Label</h3>
+          <p>A&R, artist development, publishing, digital distribution, and marketing to amplify releases.</p>
+        </div>
+        <!-- Video Production -->
+        <div class="card service">
+          <div class="icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="3" y="5" width="14" height="14" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M17 10l4-2v8l-4-2v-4z" stroke="currentColor" stroke-width="1.5"/></svg>
+          </div>
+          <h3>Video Production</h3>
+          <p>Concept to camera: scripting, crewing, cinematography, production management, and post‑supervision.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Work / Showcase -->
+  <section id="work" class="section">
+    <div class="container">
+      <div class="eyebrow">Work</div>
+      <h2>Selected releases & edits</h2>
+      <p class="lead">A quick look at recent uploads from the RUDRA MEDIA YouTube channel.</p>
+      <div class="grid showcase" style="margin-top:18px">
+        <div class="card" style="padding:16px">
+          <iframe class="video" src="https://www.youtube.com/embed?listType=user_uploads&list=RUDRAMEDIA" title="RUDRA MEDIA YouTube uploads" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+        </div>
+        <div class="card" style="padding:22px">
+          <h3 style="margin-top:0">Why creators partner with us</h3>
+          <ul style="margin:0; padding-left:18px; color:var(--muted)">
+            <li>Color‑managed pipeline (ACES/Rec.709) for consistent delivery.</li>
+            <li>Audio post that translates across devices & venues.</li>
+            <li>Tight feedback loops with clear milestones and review links.</li>
+            <li>Label muscle for music releases, sync, and promotion.</li>
+          </ul>
+          <a class="btn" style="margin-top:16px" href="https://www.youtube.com/@RUDRAMEDIA/videos" target="_blank" rel="noopener">More videos</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Founder -->
+  <section id="founder" class="section">
+    <div class="container grid founder">
+      <div class="card" style="display:flex; gap:16px; align-items:center">
+        <div class="avatar">R</div>
+        <div>
+          <div class="eyebrow">Founder & Owner</div>
+          <h2 style="margin:6px 0 4px">Rahul Singh Rathod</h2>
+          <p class="lead" style="margin:0">Entrepreneur, producer, and creative lead at RUDRA MEDIA, Rahul drives the studio’s standard for quality, collaboration, and artist‑first outcomes.</p>
+        </div>
+      </div>
+      <div class="card">
+        <div style="display:flex; gap:14px; flex-wrap:wrap">
+          <div style="flex:1 1 220px">
+            <h3 style="margin:0 0 6px">Focus</h3>
+            <p class="lead">Post supervision • Music strategy • Production leadership</p>
+          </div>
+          <div style="flex:1 1 220px">
+            <h3 style="margin:0 0 6px">Highlights</h3>
+            <ul style="margin:0; padding-left:18px; color:var(--muted)">
+              <li>Built integrated production → post → label workflow.</li>
+              <li>Championed emerging artists through curated releases.</li>
+              <li>Delivered cross‑platform content for brands & creators.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section">
+    <div class="container grid" style="grid-template-columns:1.1fr .9fr">
+      <div class="card" style="padding:26px">
+        <div class="eyebrow">Contact</div>
+        <h2>Start your project</h2>
+        <p class="lead">Tell us about your video, film, ad, or release. We usually reply within one business day.</p>
+        <form action="mailto:hello@rudramedia.example" method="post">
+          <input required type="text" name="name" placeholder="Your name" />
+          <input required type="email" name="email" placeholder="Email" />
+          <input type="text" name="subject" placeholder="Project type (music video, ad, short film…)" />
+          <textarea name="message" rows="5" placeholder="Tell us about timeline, budget range, and references"></textarea>
+          <div style="display:flex; gap:10px; align-items:center; flex-wrap:wrap">
+            <button class="btn primary" type="submit">Send inquiry</button>
+            <a class="btn" href="https://www.youtube.com/@RUDRAMEDIA" target="_blank" rel="noopener">YouTube Channel</a>
+          </div>
+        </form>
+      </div>
+      <div class="card" style="padding:26px">
+        <h3 style="margin:0 0 8px">Studios & remotes</h3>
+        <p class="lead">We work worldwide with secure cloud review and delivery. On‑site and remote workflows available.</p>
+        <div style="display:grid; gap:8px; margin-top:10px; color:var(--muted)">
+          <div>• Color‑managed suites (HDR/SDR)</div>
+          <div>• Dolby‑ready mix room</div>
+          <div>• Proxy/Original relink pipeline</div>
+          <div>• Encrypted client review links</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container" style="display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap">
+      <div>© <span id="y"></span> RUDRA MEDIA. All rights reserved.</div>
+      <div>
+        <a href="#about">About</a> ·
+        <a href="#services">Services</a> ·
+        <a href="#work">Work</a> ·
+        <a href="#founder">Founder</a> ·
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>
